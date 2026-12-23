@@ -8,7 +8,7 @@ $Cert = Get-ChildItem Cert:\LocalMachine\My |
     Where-Object {
         $_.HasPrivateKey -and
         $_.Subject -eq "CN=$AzureAdDeviceId" -and
-        $_.Issuer -like "*Rename*"
+        $_.Issuer -like "#Input Name"
     } |
     Select-Object -First 1
 
